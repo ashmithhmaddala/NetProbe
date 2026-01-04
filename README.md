@@ -4,7 +4,7 @@
 
 NetProbe is a passive network analysis tool designed for security researchers, penetration testers, and SOC analysts. It captures and analyzes network metadata to detect suspicious patterns such as DNS tunneling, C2 beaconing, and cleartext credential transmission.
 
-The tool focuses exclusively on protocol metadata—not payload inspection—making it suitable for environments where privacy compliance is a concern.
+The tool focuses exclusively on protocol metadata, not payload inspection, making it suitable for environments where privacy compliance is a concern.
 
 ---
 
